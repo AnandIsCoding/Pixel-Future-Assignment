@@ -99,7 +99,7 @@ export default async function OrdersPage(props: {
         ))}
       </div>
 
-      {/* Pagination */}
+      {/* Pagination prev and next btn*/}
       {totalPages > 1 && (
         <div className="flex justify-between mt-4">
           {page > 1 ? (

@@ -31,13 +31,13 @@ export default function OrderDetail({ params }: OrderDetailProps) {
 
     fetchOrder();
   }, [orderId]);
-
+  // show a loading text
   if (loading)
     return <p className="text-center text-white mt-10 animate-pulse">Loading...</p>;
-
+// error message
   if (error)
     return <p className="text-center text-red-500 mt-10 font-semibold">{error}</p>;
-
+// handle save function
   const handleSave = async () => {
     setSaving(true);
     const result = await updateOrder(orderId, {
@@ -58,6 +58,7 @@ export default function OrderDetail({ params }: OrderDetailProps) {
     setSaving(false);
   };
 
+  // handle cancel to make false isEditing
   const handleCancel = () => {
     setDraft(order); // revert changes
     setIsEditing(false);

@@ -23,7 +23,7 @@ export default function OrderForm() {
     setLoading(false);
 
     if (result.success) {
-      alert(result.message); // Can replace with toast later
+      alert(result.message); 
       router.push("/orders");
     } else {
       alert(result.error || "Something went wrong");
