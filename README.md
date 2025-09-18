@@ -2,7 +2,11 @@
 
 
 
-# Pixel WorkOrders Next.js Project
+# Pixel WorkOrders Assignment
+
+
+# Total time spent - 3.75 Hours
+Must watch video Demo 🌿 : https://drive.google.com/file/d/1fC7wt-yXUQeAUiLO4oO3ZJ9lzmgZokQ7/view?usp=sharing
 
 A simple work order management system built with **Next.js (App Router) + TypeScript**, **TailwindCSS**, **NextAuth**, and **Prisma + SQLite**.  
 
@@ -48,15 +52,6 @@ This README summarizes the features I implemented in this project.
 
 
 
----
-
-## Technologies Used
-- **Next.js 15+** (App Router)
-- **TypeScript**
-- **TailwindCSS**
-- **Prisma ORM + SQLite**
-- **NextAuth** (Credentials + JWT)
-- **Zod** for server-side validation
 
 ---
 
@@ -77,5 +72,8 @@ npm run dev
 ```
 
 ## Anand Jha ✨✨
+
+Portfolio: https://anandjii.web.app
+
 
 </small>
